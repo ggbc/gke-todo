@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: Secret
+metadata:
+  name: db-secret
+  namespace: todo-app
+type: Opaque
+stringData:
+  DB_PASSWORD: "minha-senha-segura-123"
+  POSTGRES_PASSWORD: "minha-senha-segura-123"
